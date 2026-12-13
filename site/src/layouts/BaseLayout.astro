@@ -1,0 +1,19 @@
+---
+import '~/styles/global.css';
+import Base from '@chirag127/oriz-shell/BaseLayout.astro';
+import Footer from '@chirag127/oriz-shell/Footer.astro';
+import Header from '@chirag127/oriz-shell/Header.astro';
+
+interface Props { title?: string; description?: string }
+const { title = 'Civic', description = 'ORIZ civic: government services, elections and public information.' } = Astro.props;
+const nav = [
+  { label: 'Civic', href: '/civic/' },
+  { label: 'All tools', href: '/tools/' },
+];
+---
+
+<Base title={title} description={description} siteName="ORIZ Civic" siteUrl="https://oriz.in" jsonLd={[]}>
+  <Header slot="header" name="ORIZ Civic" homeHref="/civic/" section="Civic" nav={nav} />
+  <slot />
+  <Footer slot="footer" name="ORIZ Civic" blurb="Civic information for ORIZ." sectionTitle="Civic" links={nav} toolsTitle="Civic" tools={[]} more={[]} credit="Always confirm details on official sites." />
+</Base>
