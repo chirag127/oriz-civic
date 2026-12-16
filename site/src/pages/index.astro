@@ -3,8 +3,14 @@ import BaseLayout from '~/layouts/BaseLayout.astro';
 ---
 
 <BaseLayout title="Civic">
-  <main class="mx-auto w-full max-w-4xl px-4 py-8">
+  <div class="mx-auto w-full max-w-4xl px-4 py-8">
     <h1 class="text-3xl font-bold tracking-tight">Civic</h1>
-    <p class="mt-2 text-lg text-muted-foreground">Government services, elections and public information for ORIZ. Coming soon.</p>
-  </main>
+    <p class="mt-2 text-lg text-muted-foreground">Government services, elections and public information for ORIZ.</p>
+    <ul class="mt-6 grid gap-4 sm:grid-cols-2">
+      <li class="rounded-lg border p-4">
+        <h2 class="text-xl font-semibold"><a class="underline-offset-4 hover:underline" href="/civic/schemes/">Government scheme finder</a></h2>
+        <p class="text-muted-foreground">Filter central schemes by age, income, state and occupation. Each entry cites its official source.</p>
+      </li>
+    </ul>
+  </div>
 </BaseLayout>

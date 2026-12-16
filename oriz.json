@@ -3,14 +3,14 @@
   "name": "Civic",
   "path": "/civic/",
   "category": "civic",
-  "description": "ORIZ civic category. Status: Coming soon.",
+  "description": "ORIZ civic: government scheme finder and public information.",
   "status": "live",
   "icon": "folder",
   "items": [
     {
-      "name": ".gitkeep",
-      "path": "/civic/.gitkeep/",
-      "status": "planned"
+      "name": "Government scheme finder",
+      "path": "/civic/schemes/",
+      "status": "live"
     }
   ]
 }
