@@ -35,6 +35,7 @@ const OCCUPATIONS: Record<string, string> = {
   entrepreneur: 'Entrepreneur or business owner',
   shopkeeper: 'Shopkeeper or trader',
   student: 'Student',
+  livestock: 'Livestock keeper or dairy farmer',
 };
 
 /** A scheme is hidden only when a value the source states clearly rules the person out. */

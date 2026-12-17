@@ -222,6 +222,102 @@
       "as_of": "2026-12-17",
       "source_url": "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=89",
       "source_name": "nsiindia.gov.in (National Savings Institute)"
+    },
+    {
+      "id": "rgm",
+      "name": "Rashtriya Gokul Mission (revised)",
+      "ministry": "Department of Animal Husbandry and Dairying, Ministry of Fisheries, Animal Husbandry and Dairying",
+      "benefit": "Cattle and buffalo breeding support. Most components are paid as 100% grant-in-aid to implementing agencies. Farmers can get assistance of up to 50% of the cost of sex sorted semen, and 3% interest subvention on a loan from a milk union, financial institution or bank to buy a high genetic merit IVF-born heifer. Implementing agencies get one-time assistance of 35% of the capital cost of housing and heifer induction at Heifer Rearing Centres.",
+      "who": "Farmers who take part in the sex sorted semen programme or who borrow to buy a high genetic merit IVF-born heifer from a Heifer Rearing Centre or Breed Multiplication Farm. Other components go to State and central implementing agencies, not to individual farmers.",
+      "min_age": null,
+      "max_age": null,
+      "max_annual_income_inr": null,
+      "states": null,
+      "occupations": [
+        "farmer",
+        "livestock"
+      ],
+      "source_url": "https://www.dahd.gov.in/static/uploads/2025/07/6b5e830df4595ed73dc9f287bf2d5221.pdf",
+      "source_name": "Operational Guidelines for the revised Rashtriya Gokul Mission (dahd.gov.in)",
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "nlm-entrepreneurship",
+      "name": "National Livestock Mission: entrepreneurship development",
+      "ministry": "Department of Animal Husbandry and Dairying, Ministry of Fisheries, Animal Husbandry and Dairying",
+      "benefit": "One-time capital subsidy of 50% of the project cost, paid in two equal instalments through a bank or financial institution loan, for livestock enterprises such as rural poultry, sheep and goat, and piggery. The maximum subsidy per unit depends on the activity. The guideline text shows Rs 25 lakh, Rs 30 lakh and Rs 50 lakh for different activities.",
+      "who": "Individuals, self-help groups, farmer producer organisations, farmer co-operative organisations, joint liability groups and Section 8 companies. The applicant arranges the remaining cost through a bank loan, another institution or own funds. This entry reads the July 2021 operational guidelines. A newer comprehensive guideline exists, so confirm the current limits.",
+      "min_age": null,
+      "max_age": null,
+      "max_annual_income_inr": null,
+      "states": null,
+      "occupations": [
+        "farmer",
+        "livestock",
+        "entrepreneur"
+      ],
+      "source_url": "https://www.dahd.gov.in/static/uploads/2025/07/eb304279a63572d62e2abcf714a05e4d.pdf",
+      "source_name": "Operational Guidelines for the National Livestock Mission, July 2021 (dahd.gov.in)",
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "pashudhan-bima",
+      "name": "Livestock insurance (Pashudhan Bima Yojana, under the National Livestock Mission)",
+      "ministry": "Department of Animal Husbandry and Dairying, Ministry of Fisheries, Animal Husbandry and Dairying",
+      "benefit": "Government subsidy on the livestock insurance premium. The Pashudhan Bima Yojana portal states an 85% government subsidy on the premium and settlement of 90% of claims within 21 days of submission. The July 2021 National Livestock Mission guideline instead lists premium shares by category. For example, for BPL, SC or ST owners in normal areas the Centre pays 40%, the State 30% and the owner 30%. The two sources differ, so confirm the current rate on the portal.",
+      "who": "Owners of indigenous or crossbred milch animals, pack animals (horses, donkeys, mules, camels, ponies, male cattle and buffalo) and other livestock such as goat, sheep, pig, rabbit, yak and mithun. The guideline limits the subsidy to 5 animals per household, or 5 cattle units for sheep, goat, pig and rabbit (1 cattle unit is 10 of these animals). Household is defined as in MGNREGA.",
+      "min_age": null,
+      "max_age": null,
+      "max_annual_income_inr": null,
+      "states": null,
+      "occupations": [
+        "farmer",
+        "livestock"
+      ],
+      "source_url": "https://rashtriyapashubima.dahd.gov.in/",
+      "source_name": "rashtriyapashubima.dahd.gov.in (DAHD)",
+      "as_of": "2026-12-17",
+      "more_sources": [
+        {
+          "name": "National Livestock Mission operational guidelines, July 2021 (premium shares and animal limits)",
+          "url": "https://www.dahd.gov.in/static/uploads/2025/07/eb304279a63572d62e2abcf714a05e4d.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ahidf",
+      "name": "Animal Husbandry Infrastructure Development Fund (AHIDF)",
+      "ministry": "Department of Animal Husbandry and Dairying, Ministry of Fisheries, Animal Husbandry and Dairying",
+      "benefit": "3% interest subvention on loans for dairy processing and value addition, meat processing and value addition, and animal feed plants. Loans of up to 90% of the project cost come from scheduled banks. Subvention is paid for up to 8 years of repayment. A credit guarantee of up to 25% of the credit applies to viable projects within the MSME limits. The fund is Rs 15,000 crore. Land, working capital, old machinery and vehicles for personal use are excluded from subvention.",
+      "who": "Farmer producer organisations, private companies, individual entrepreneurs, Section 8 companies and micro, small and medium enterprises. Borrower contribution can be 10% for micro and small units, up to 15% for medium units and up to 25% for others. A borrower who defaults on repayment in a year does not get the subvention.",
+      "min_age": null,
+      "max_age": null,
+      "max_annual_income_inr": null,
+      "states": null,
+      "occupations": [
+        "entrepreneur"
+      ],
+      "source_url": "https://www.dahd.gov.in/static/uploads/2025/07/f2a93a472b4c4f13bc0364f1863ae584.pdf",
+      "source_name": "Frequently Asked Questions on AHIDF (dahd.gov.in)",
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "lhdcp-mvu-1962",
+      "name": "Mobile Veterinary Units and the 1962 helpline (Livestock Health and Disease Control Programme)",
+      "ministry": "Department of Animal Husbandry and Dairying, Ministry of Fisheries, Animal Husbandry and Dairying",
+      "benefit": "Veterinary service at the farmer's doorstep for emergency treatment of animals. The farmer calls the 1962 toll-free number, a State or UT call centre takes the call, and a Mobile Veterinary Unit is sent. Each unit carries equipment for diagnosis, treatment and minor surgery, with one veterinarian, one para-veterinarian and a driver-cum-attendant.",
+      "who": "Farmers and livestock keepers in States and UTs that run the service. The guideline asks each State or UT to report whether the 1962 line and call centre are functional, so availability can differ by State. Hours, response time and any charge are not stated in the parts of the guideline read.",
+      "min_age": null,
+      "max_age": null,
+      "max_annual_income_inr": null,
+      "states": null,
+      "occupations": [
+        "farmer",
+        "livestock"
+      ],
+      "source_url": "https://www.dahd.gov.in/static/uploads/2026/10/d24462e1bc73fc0b7a13d3a9349f030a.pdf",
+      "source_name": "Operational Guidelines of the Livestock Health and Disease Control Programme, section 3.3 (dahd.gov.in)",
+      "as_of": "2026-12-17"
     }
   ]
 }
