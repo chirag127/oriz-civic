@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "note": "Each entry was read from the official page in source_url on the as_of date. A null value means the source page does not state it. Nothing is guessed.",
   "schemes": [
     {
@@ -12,7 +12,9 @@
       "max_age": null,
       "max_annual_income_inr": null,
       "states": null,
-      "occupations": ["farmer"],
+      "occupations": [
+        "farmer"
+      ],
       "source_url": "https://pmkisan.gov.in/",
       "source_name": "pmkisan.gov.in (Department of Agriculture and Farmers Welfare)",
       "as_of": "2026-12-16"
@@ -27,7 +29,9 @@
       "max_age": null,
       "max_annual_income_inr": null,
       "states": null,
-      "occupations": ["artisan"],
+      "occupations": [
+        "artisan"
+      ],
       "source_url": "https://pmvishwakarma.gov.in/",
       "source_name": "pmvishwakarma.gov.in (Ministry of MSME)",
       "as_of": "2026-12-16"
@@ -42,7 +46,9 @@
       "max_age": null,
       "max_annual_income_inr": null,
       "states": null,
-      "occupations": ["entrepreneur"],
+      "occupations": [
+        "entrepreneur"
+      ],
       "source_url": "https://www.standupmitra.in/Home/SUISchemes",
       "source_name": "standupmitra.in",
       "as_of": "2026-12-16"
@@ -57,7 +63,10 @@
       "max_age": null,
       "max_annual_income_inr": null,
       "states": null,
-      "occupations": ["entrepreneur", "shopkeeper"],
+      "occupations": [
+        "entrepreneur",
+        "shopkeeper"
+      ],
       "source_url": "https://www.mudra.org.in/Offerings",
       "source_name": "mudra.org.in",
       "as_of": "2026-12-16"
@@ -87,7 +96,9 @@
       "max_age": null,
       "max_annual_income_inr": null,
       "states": null,
-      "occupations": ["student"],
+      "occupations": [
+        "student"
+      ],
       "source_url": "https://scholarships.gov.in/",
       "source_name": "scholarships.gov.in (National Scholarship Portal)",
       "as_of": "2026-12-16"
@@ -106,6 +117,111 @@
       "source_url": "https://pmaymis.gov.in/",
       "source_name": "pmaymis.gov.in (MoHUA)",
       "as_of": "2026-12-16"
+    },
+    {
+      "id": "pm-jay",
+      "name": "Ayushman Bharat PM-JAY",
+      "ministry": "Implemented by the National Health Authority",
+      "benefit": "Health cover for eligible families. The cover amount per family is not stated on the official pages that could be read on the as-of date, so it is left out. Check it on the official site.",
+      "who": "Not stated on the pages that could be read. Check eligibility on the official site.",
+      "min_age": null,
+      "max_age": null,
+      "max_annual_income_inr": null,
+      "states": null,
+      "occupations": null,
+      "as_of": "2026-12-17",
+      "source_url": "https://nha.gov.in/PM-JAY",
+      "source_name": "nha.gov.in (National Health Authority)"
+    },
+    {
+      "id": "apy",
+      "name": "Atal Pension Yojana (APY)",
+      "ministry": "Government of India, administered by PFRDA",
+      "benefit": "A guaranteed minimum pension of Rs 1,000, 2,000, 3,000, 4,000 or 5,000 per month after age 60, paid until death. The spouse then receives the same amount until the spouse's death.",
+      "who": "Indian citizens with a savings bank account in a bank or the Department of Posts. Joining age is 18 to 40 years. Anyone who is or has been an income tax payer is not eligible from 1 October 2022.",
+      "min_age": 18,
+      "max_age": 40,
+      "max_annual_income_inr": null,
+      "states": null,
+      "occupations": null,
+      "as_of": "2026-12-17",
+      "source_url": "https://www.pfrda.org.in/schemes/atal-pension-yojana-apy",
+      "source_name": "pfrda.org.in (Pension Fund Regulatory and Development Authority)"
+    },
+    {
+      "id": "pmjjby",
+      "name": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)",
+      "ministry": "Department of Financial Services, Ministry of Finance",
+      "benefit": "Life cover of Rs 2 lakh for death from any cause. Premium is Rs 436 per year, paid by auto-debit from the bank account. Cover runs from 1 June to 31 May and renews each year.",
+      "who": "People aged 18 to 50 years who have a bank account, since enrolment is linked to it.",
+      "min_age": 18,
+      "max_age": 50,
+      "max_annual_income_inr": null,
+      "states": null,
+      "occupations": null,
+      "as_of": "2026-12-17",
+      "source_url": "https://financialservices.gov.in/pradhan-mantri-jeevan-jyoti-bima-yojana-pmjjby",
+      "source_name": "financialservices.gov.in (Department of Financial Services)"
+    },
+    {
+      "id": "pmsby",
+      "name": "Pradhan Mantri Suraksha Bima Yojana (PMSBY)",
+      "ministry": "Department of Financial Services, Ministry of Finance",
+      "benefit": "One-year accident insurance. Rs 2 lakh for death or permanent total disability and Rs 1 lakh for partial disability. Premium is Rs 20 per year, paid by auto-debit. Cover runs from 1 June to 31 May and renews each year.",
+      "who": "People aged 18 to 70 years who have a bank account and consent to auto-debit.",
+      "min_age": 18,
+      "max_age": 70,
+      "max_annual_income_inr": null,
+      "states": null,
+      "occupations": null,
+      "as_of": "2026-12-17",
+      "source_url": "https://financialservices.gov.in/pradhan-mantri-suraksha-bima-yojana-pmsby",
+      "source_name": "financialservices.gov.in (Department of Financial Services)"
+    },
+    {
+      "id": "mgnrega",
+      "name": "Mahatma Gandhi NREGA (MGNREGA)",
+      "ministry": "Ministry of Rural Development",
+      "benefit": "At least 100 days of guaranteed wage employment in a financial year to a rural household. Work must be provided within 15 days of a demand. The site also shows a banner for a new VB-G RAM G website, so the scheme platform may be changing.",
+      "who": "Every rural household whose adult members volunteer to do unskilled manual work.",
+      "min_age": null,
+      "max_age": null,
+      "max_annual_income_inr": null,
+      "states": null,
+      "occupations": null,
+      "as_of": "2026-12-17",
+      "source_url": "https://nrega.dord.gov.in/",
+      "source_name": "nrega.dord.gov.in (Ministry of Rural Development)"
+    },
+    {
+      "id": "pmay-g",
+      "name": "Pradhan Mantri Awaas Yojana - Gramin (PMAY-G)",
+      "ministry": "Ministry of Rural Development",
+      "benefit": "Housing support for rural households. The unit assistance amount and house size are not stated on the home page, so they are left out.",
+      "who": "Eligibility is checked against the housing deprivation and kutcha home criteria under the AwaasPlus 2024 survey guidelines. The home page does not list the full rules.",
+      "min_age": null,
+      "max_age": null,
+      "max_annual_income_inr": null,
+      "states": null,
+      "occupations": null,
+      "as_of": "2026-12-17",
+      "source_url": "https://pmayg.dord.gov.in/",
+      "source_name": "pmayg.dord.gov.in (Ministry of Rural Development)"
+    },
+    {
+      "id": "ssy",
+      "name": "Sukanya Samriddhi Yojana (SSY)",
+      "ministry": "Ministry of Finance (the page names the National Savings Institute under Department of Economic Affairs)",
+      "benefit": "A savings account for a girl child. Minimum deposit Rs 250 and maximum Rs 1.5 lakh in a financial year. The account matures 21 years after it is opened. It can be closed early on marriage after the girl is 18. The interest rate is on a separate page and is not listed here.",
+      "who": "Parent or guardian of a girl child. The account can be opened until she is 10 years old. Only one account per girl child. Open at a post office or authorised bank.",
+      "min_age": null,
+      "max_age": null,
+      "max_annual_income_inr": null,
+      "states": null,
+      "occupations": null,
+      "as_of": "2026-12-17",
+      "source_url": "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=89",
+      "source_name": "nsiindia.gov.in (National Savings Institute)"
     }
   ]
 }
