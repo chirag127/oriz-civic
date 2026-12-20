@@ -1,19 +1,54 @@
 ---
 import '~/styles/global.css';
-import Base from '@chirag127/oriz-shell/BaseLayout.astro';
-import Footer from '@chirag127/oriz-shell/Footer.astro';
-import Header from '@chirag127/oriz-shell/Header.astro';
+import PageFrame from '@chirag127/oriz-shell/PageFrame.astro';
 
 interface Props { title?: string; description?: string }
 const { title = 'Civic', description = 'ORIZ civic: government services, elections and public information.' } = Astro.props;
+// Header: section home, then the section pages. Everything else goes under "More tools".
 const nav = [
   { label: 'Civic', href: '/civic/' },
-  { label: 'All tools', href: '/tools/' },
+  { label: 'Scheme finder', href: '/civic/schemes/' },
 ];
+const tools = [
+  { label: 'All Oriz tools', href: '/tools/' },
+  { label: 'Oriz home', href: '/' },
+];
+// The site builds at / and is served under /civic/ (ORIZ_PATH_PREFIX), so add the prefix for current-page marks.
+const prefix = (typeof process !== 'undefined' ? (process.env.ORIZ_PATH_PREFIX ?? '') : '').replace(/^\/+|\/+$/g, '');
+const path = Astro.url.pathname;
+const currentPath = prefix && !path.startsWith(`/${prefix}/`) ? `/${prefix}${path}` : path;
+const sidebar = {
+  currentPath,
+  groups: [
+    {
+      label: 'Civic',
+      items: [
+        { label: 'Overview', href: '/civic/' },
+        { label: 'Government scheme finder', href: '/civic/schemes/' },
+      ],
+    },
+    { label: 'Data', items: [{ label: 'Scheme data (JSON)', href: '/civic/schemes.json' }] },
+  ],
+};
 ---
 
-<Base title={title} description={description} siteName="ORIZ Civic" siteUrl="https://oriz.in" jsonLd={[]}>
-  <Header slot="header" name="ORIZ Civic" homeHref="/civic/" section="Civic" nav={nav} />
+<PageFrame
+  title={title}
+  description={description}
+  siteName="ORIZ Civic"
+  siteUrl="https://oriz.in"
+  jsonLd={[]}
+  header={{ name: 'ORIZ Civic', homeHref: '/civic/', section: 'Civic', nav, tools, currentPath }}
+  sidebar={sidebar}
+  footer={{
+    name: 'ORIZ Civic',
+    blurb: 'Civic information for ORIZ.',
+    sectionTitle: 'Civic',
+    links: nav,
+    // The kit footer always has a "More" column (it adds "Oriz home"), so the extra links go there.
+    more: [{ label: 'All Oriz tools', href: '/tools/' }],
+    credit: 'Always confirm details on official sites.',
+  }}
+>
   <slot />
-  <Footer slot="footer" name="ORIZ Civic" blurb="Civic information for ORIZ." sectionTitle="Civic" links={nav} toolsTitle="Civic" tools={[]} more={[]} credit="Always confirm details on official sites." />
-</Base>
+</PageFrame>
