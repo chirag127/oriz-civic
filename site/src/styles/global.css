@@ -1,5 +1,38 @@
 @import '@chirag127/oriz-design/globals.css';
 @import '@chirag127/oriz-shell/shell.css';
 
-html { font-size: 18px; }
-body { font-family: var(--font-sans); line-height: 1.6; }
+[data-oriz-frame-content] {
+  overflow-wrap: anywhere;
+}
+
+[data-oriz-frame-content] :where(form > div, ul > li, [data-slot='native-select-wrapper']) {
+  min-width: 0;
+}
+
+[data-oriz-frame-content] :where([data-slot='badge']) {
+  height: auto;
+  max-width: 100%;
+  overflow: visible;
+  white-space: normal;
+  line-height: 1.5;
+  transition-property: color, background-color, border-color, box-shadow;
+}
+
+[data-oriz-frame-content] :where(h1, h2) {
+  text-wrap: balance;
+}
+
+[data-oriz-frame-content] :where(a, button):focus-visible {
+  outline: 2px solid var(--foreground);
+  outline-offset: 3px;
+}
+
+[data-oriz-frame-content] :where(a):hover {
+  text-decoration-thickness: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-oriz-frame-content] [data-slot='badge'] {
+    transition: none;
+  }
+}

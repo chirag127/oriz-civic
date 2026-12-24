@@ -116,7 +116,7 @@ export default function SchemeFinder({ schemes, asOf }: { schemes: Scheme[]; asO
             <div className="mt-3 flex flex-wrap gap-2">
               <Badge variant="secondary">Min age: {s.min_age ?? 'not stated'}</Badge>
               <Badge variant="secondary">Income cap: {s.max_annual_income_inr === null ? 'not stated' : `Rs ${s.max_annual_income_inr.toLocaleString('en-IN')}`}</Badge>
-              <Badge variant="secondary">States: {s.states === null ? 'all India' : s.states.join(', ')}</Badge>
+              <Badge variant="secondary">States: {s.states === null ? 'not stated' : s.states.join(', ')}</Badge>
             </div>
             <p className="mt-3 text-sm">
               Source: <a className="underline underline-offset-4" href={s.source_url} rel="noopener noreferrer" target="_blank">{s.source_name}<span className="sr-only"> (opens in a new tab)</span></a>. Read on {s.as_of}.

@@ -6,8 +6,8 @@ import BaseLayout from '~/layouts/BaseLayout.astro';
 
 <BaseLayout title="Government scheme finder" description="Find central government schemes by age, income, state and occupation. Every entry cites its official source and date.">
   <h1 class="text-3xl font-bold tracking-tight">Government scheme finder</h1>
-  <p class="mt-2 text-lg text-muted-foreground">Central government schemes, read from official ministry pages. Filters run in your browser. Nothing you type is sent anywhere.</p>
-  <p class="mt-2 text-base">This list is a starting set, not every scheme. Details change, so confirm each one on the official site before you apply.</p>
+  <p class="oriz-reading mt-2 text-muted-foreground">Central government schemes, read from official ministry pages. Filters run in your browser. Nothing you type is sent anywhere.</p>
+  <p class="oriz-reading mt-2">This list is a starting set, not every scheme. Details change, so confirm each one on the official site before you apply.</p>
   <div class="mt-6">
     <SchemeFinder client:load schemes={data.schemes} asOf={data.as_of} />
   </div>

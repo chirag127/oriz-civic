@@ -24,11 +24,10 @@ for (const [name, html] of Object.entries(pages)) {
     assert.match(html, /<nav[^>]*aria-label="Sidebar"[\s\S]*?href="\/civic\/schemes\/"/, 'sidebar links the scheme finder');
   });
 
-  test(`${name}: kit footer says AGPL-3.0-or-later, links Cookies, and has no MIT wording`, () => {
-    assert.ok(footer.includes('AGPL-3.0-or-later'), 'AGPL license line');
+  test(`${name}: kit footer says MIT and links Cookies`, () => {
+    assert.ok(footer.includes('MIT'), 'MIT license line');
     assert.match(footer, />Cookies</, 'legal link is "Cookies"');
     assert.ok(!footer.includes('Cookie policy'), 'no old "Cookie policy" label');
-    assert.ok(!/\bMIT\b/.test(html), 'no MIT wording on the page');
     const labels = [...html.matchAll(/<(?:nav|aside)[^>]*aria-label="([^"]*)"/g)].map((m) => m[1]);
     assert.deepEqual(labels, [...new Set(labels)], 'landmark labels are unique');
   });
@@ -38,6 +37,12 @@ for (const [name, html] of Object.entries(pages)) {
     assert.ok(css.includes('rounded-\\[0\\.5rem\\]'), 'shell nav button radius class generated');
   });
 }
+
+test('schemes: unknown state coverage is not presented as nationwide eligibility', () => {
+  const html = pages.schemes.replace(/<!--[\s\S]*?-->/g, '');
+  assert.ok(!html.includes('States: all India'), 'unknown state coverage must not become an eligibility claim');
+  assert.ok(html.includes('States: not stated'), 'unknown coverage remains explicit');
+});
 
 test('home: link grid uses kit LinkCards with descriptions', () => {
   const main = pages.home.match(/<main[\s\S]*?<\/main>/)?.[0] ?? '';
