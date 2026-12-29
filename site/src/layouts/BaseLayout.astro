@@ -1,6 +1,6 @@
 ---
 import '~/styles/global.css';
-import PageFrame from '@chirag127/oriz-shell/PageFrame.astro';
+import PageFrame from '@chirag127/oriz-astro/PageFrame.astro';
 
 interface Props { title?: string; description?: string }
 const { title = 'Civic', description = 'ORIZ civic: government services, elections and public information.' } = Astro.props;
@@ -38,9 +38,18 @@ const sidebar = {
   siteName="ORIZ Civic"
   siteUrl="https://oriz.in"
   jsonLd={[]}
-  header={{ name: 'ORIZ Civic', homeHref: '/civic/', section: 'Civic', nav, tools, currentPath }}
+  header={{ name: 'ORIZ Civic', homeHref: '/civic/', nav, tools, currentPath }}
   sidebar={sidebar}
   footer={{
+    copyright: 'Open source under ',
+    license: 'MIT',
+    home: { label: 'Oriz home', href: '/' },
+    legal: [
+      { label: 'Privacy policy', href: '/legal/privacy/' },
+      { label: 'Terms of use', href: '/legal/terms/' },
+      { label: 'Cookies', href: '/legal/cookies/' },
+    ],
+    sourceHref: 'https://github.com/chirag127/oriz-civic',
     name: 'ORIZ Civic',
     blurb: 'Civic information for ORIZ.',
     sectionTitle: 'Civic',

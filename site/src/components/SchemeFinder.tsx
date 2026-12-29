@@ -1,7 +1,7 @@
-import { Badge } from '@chirag127/oriz-shell/ui/badge';
-import { Input } from '@chirag127/oriz-shell/ui/input';
-import { Label } from '@chirag127/oriz-shell/ui/label';
-import { NativeSelect, NativeSelectOption } from '@chirag127/oriz-shell/ui/native-select';
+import { Badge } from '@chirag127/oriz-ui/badge';
+import { Input } from '@chirag127/oriz-ui/input';
+import { Label } from '@chirag127/oriz-ui/label';
+import { NativeSelect, NativeSelectOption } from '@chirag127/oriz-ui/native-select';
 import { useMemo, useState } from 'react';
 
 export interface Scheme {
